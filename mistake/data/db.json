@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "checked": false,
+      "item": "Almonds, Unsalted, in the blue bag"
+    },
+    {
+      "id": "2",
+      "checked": false,
+      "item": "Pizza"
+    },
+    {
+      "id": "3",
+      "checked": false,
+      "item": "Bread"
+    },
+    {
+      "id": "31",
+      "checked": false,
+      "item": "pizza"
+    },
+    {
+      "id": "311",
+      "checked": true,
+      "item": "butter"
+    },
+    {
+      "id": "3111",
+      "checked": true,
+      "item": "rice"
+    },
+    {
+      "id": "31111",
+      "checked": false,
+      "item": "beans"
+    }
+  ]
+}
